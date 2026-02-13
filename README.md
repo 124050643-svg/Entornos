@@ -34,6 +34,8 @@ pip freeze > requirements.txt
 python app.py
 ```
 
+Acceder a: http://127.0.0.1:8080 en tu navegador.
+
 5) Git + GitHub (subir proyecto, asegurarse de no incluir `.env`):
 
 ```powershell

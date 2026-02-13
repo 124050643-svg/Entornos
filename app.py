@@ -16,4 +16,5 @@ def index():
 
 
 if __name__ == '__main__':
-    app.run(debug=debug)
+    # Configuración compatible con antivirus/firewall en Windows
+    app.run(host='127.0.0.1', port=8080, debug=False, use_reloader=False, use_debugger=False)
